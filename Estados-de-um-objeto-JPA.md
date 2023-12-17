@@ -1,3 +1,9 @@
 **Insert:**
 
 ![1 - Insert](https://github.com/Robson-Teixeira/java-jpa-hibernate-loja/assets/23440285/c7e37859-44f0-41f3-becb-b0bd50834fe7)
+
+
+**Update:**
+
+![2 - Update](https://github.com/Robson-Teixeira/java-jpa-hibernate-loja/assets/23440285/95abf584-d063-43f4-8666-ecce0e28d4a4)
+
